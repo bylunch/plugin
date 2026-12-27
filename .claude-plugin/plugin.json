@@ -1,0 +1,20 @@
+{
+  "name": "bylunch",
+  "displayName": "Bylunch",
+  "version": "1.0.0",
+  "description": "Edit your Bylunch website by asking Claude. Change words, pictures and layout, build new pages, see them as visitors will on desktop and phone, and publish when you say yes.",
+  "author": {
+    "name": "Bylunch",
+    "email": "hello@bylunch.ai",
+    "url": "https://bylunch.ai"
+  },
+  "homepage": "https://bylunch.ai/claude/",
+  "repository": "https://github.com/bylunch/plugin",
+  "license": "MIT",
+  "keywords": ["website", "website-builder", "web-design", "landing-pages", "publishing"],
+  "icon": "./assets/icon.png",
+  "documentationUrl": "https://bylunch.ai/help/connect-your-ai/",
+  "supportUrl": "https://bylunch.ai/help/help-and-reporting/",
+  "privacyPolicyUrl": "https://bylunch.ai/privacy/",
+  "termsOfServiceUrl": "https://bylunch.ai/terms/"
+}

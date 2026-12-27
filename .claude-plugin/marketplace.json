@@ -1,0 +1,12 @@
+{
+  "name": "bylunch",
+  "description": "The Bylunch website builder, for Claude.",
+  "owner": { "name": "Bylunch", "email": "hello@bylunch.ai" },
+  "plugins": [
+    {
+      "name": "bylunch",
+      "source": "./",
+      "description": "Edit your Bylunch website by asking Claude, and publish when you say yes."
+    }
+  ]
+}
